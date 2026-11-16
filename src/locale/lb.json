@@ -11,7 +11,7 @@
 			"locale": "Sprooch vum Interface",
 			"theme": "Faarfscheema",
 			"auto": "Automatesch",
-			"autoDesc": "Um Browserscheema orientéieren",
+			"autoDesc": "Um System-/Browserscheema orientéieren",
 			"light": "Hell",
 			"dark": "Däischter",
 			"language": "Englesch",
@@ -92,7 +92,7 @@
 		"auth": {
 			"title": "Moien",
 			"languageSelect": "Bäidroen zu Lexeemer op",
-			"start": "Ufänke mat bäidroen",
+			"start": "Ufänke mat Bäidroen",
 			"tutorial": "D'Uleedung liesen"
 		},
 		"loading": "Gëtt gelueden..."
@@ -100,7 +100,7 @@
 	"tutorial": {
 		"title": "Uleedung",
 		"of": "vu(n)",
-		"start": "Ufänke mat bäidroen",
+		"start": "Ufänke mat Bäidroen",
 		"one": {
 			"title": "Wat ass Lexica?"
 		},

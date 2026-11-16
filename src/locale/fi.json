@@ -66,6 +66,7 @@
 		"emptySearch2": "Kokeile muita hakusanoja."
 	},
 	"activityDialog": {
+		"title": "Muokkaustyyppi",
 		"hyphenation": {
 			"title": "Tavutus"
 		},
@@ -75,20 +76,38 @@
 	"home": {
 		"unauth": {
 			"title": "Tervetuloa!",
+			"body2": "Käyttämällä Lexicaa hyväksyt samalla seuraavan:",
 			"privacyPolicy": "Lexican tietosuojakäytäntö",
 			"login": "Kirjaudu sisään"
+		},
+		"auth": {
+			"title": "Hei",
+			"languageSelect": "Lisää lekseemejä kielellä",
+			"start": "Aloita muokkaaminen",
+			"tutorial": "Lue ohjeet"
 		},
 		"loading": "Ladataan..."
 	},
 	"tutorial": {
 		"title": "Opas",
+		"of": "/",
+		"start": "Aloita muokkaaminen",
+		"one": {
+			"title": "Mikä Lexica on?"
+		},
 		"two": {
 			"title": "Käyttöohje",
 			"point1Title": "Etusivu",
-			"point5Title": "Päätä istunto"
+			"point2Title": "Kortin numero",
+			"point4Title": "Ohituspainike",
+			"point4Content": "Voit käyttää tätä painiketta vaihtoehtoisena tapana ohittaa kortti.",
+			"point5Title": "Päätä istunto",
+			"point5Content": "Lopeta muokkaus ja palaa aloitussivulle."
 		},
 		"three": {
+			"title": "Muokkauskortin rakenne",
 			"point1Title": "Ylätunniste",
+			"point2Title": "Kortin sisältö",
 			"point3Title": "Toimintopainikkeet"
 		},
 		"four": {
@@ -98,11 +117,15 @@
 	"tooltips": {
 		"home": "Palaa aloitussivulle",
 		"account": "Käyttäjätunnus",
+		"info": "Näytä lekseemin tiedot",
+		"item": "Näytä kohteen tiedot",
 		"back": "Takaisin"
 	},
 	"session": {
+		"loading": "Ladataan kortteja...",
 		"error": {
 			"title": "Jokin meni pieleen",
+			"description": "Yritä ladata sivu uudelleen.",
 			"button": "Lataa uudelleen"
 		},
 		"noInternet": {
@@ -110,6 +133,7 @@
 			"button": "Yritä uudelleen"
 		},
 		"empty": {
+			"title": "Uudelleentäytettäviä kortteja ei juuri nyt ole.",
 			"button": "Palaa aloitussivulle"
 		},
 		"title": "Kortti",
@@ -129,6 +153,8 @@
 			"emptyLoad": "Hakutulokset päättyvät tähän"
 		},
 		"scriptWriting": {
+			"title1": "Kirjoita uudelleen",
+			"title2": "kielellä {lang}",
 			"button": "Seuraava",
 			"placeholder": "Kirjoita tähän"
 		},
@@ -150,8 +176,10 @@
 			"antonym": "antonyymi"
 		},
 		"item": {
+			"wikidata": "Wikidata-kohde",
 			"translations": "Käännös",
 			"images": "kuva",
+			"hasParts": "sisältää osia",
 			"aliases": "Muita nimiä:"
 		},
 		"preview": {
@@ -162,35 +190,61 @@
 			"empty": "Mitään muutoksia ei tehdä",
 			"reason": "Syy: kohdetta ei löydy"
 		},
+		"recLoading": "Noudetaan suosituksia",
 		"cardError": {
 			"title": "Lataus epäonnistui",
+			"description": "Tarkista internetyhteys ja yritä uudelleen.",
 			"button": "Yritä uudelleen"
 		},
 		"done": {
+			"title": "Kiitos, että osallistut Lexican tekemiseen!",
 			"button": "Palaa aloitussivulle"
 		},
+		"skip": {
+			"title": "Kortti ohitettu.",
+			"button": "Kumoa"
+		},
 		"warning": {
+			"title": "Päätetäänkö tämä muokkausistunto?",
 			"button1": "Jatka muokkaamista",
 			"button2": "Päätä istunto",
 			"loading": "Päätetään istuntoa..."
-		}
+		},
+		"blank": {
+			"title": "Uudelleentäytettäviä kortteja ei juuri nyt ole."
+		},
+		"emptyDescriptionHead": "Määritelmää ei löytynyt kortista",
+		"emptyDescription": "Määritelmää ei löytynyt"
 	},
 	"about": {
-		"title": "Tietoja"
+		"title": "Tietoja",
+		"page": "Lexican projektisivu Wikidatassa"
 	},
 	"privacy": {
 		"header": "Yksityisyys",
 		"title1": "Tietosuojakäytäntö",
 		"version": "Versio",
+		"section2": {
+			"privacy": "Wikimedia-säätiön tietosuojakäytäntö"
+		},
 		"title3": "Lisenssi",
 		"section3": "Näytä lisenssin {license} sivu.",
 		"license": "Lisenssi",
-		"title4": "Tietosuojakäytännön muutokset"
+		"title4": "Tietosuojakäytännön muutokset",
+		"section4": {
+			"point1": "Lexica voi muuttaa tietosuojakäytäntöään milloin tahansa.",
+			"point2": "Lexica ilmoittaa tietosuojakäytäntöön tehtävistä muutoksista ennen niiden pysyvää toteuttamista.",
+			"point3": "Tietosuojakäytäntöön tehtävistä muutoksista ilmoitetaan Lexicassa."
+		}
 	},
 	"license": {
 		"title1": "Lisenssi",
+		"section1": {
+			"content2": "Lexican lähdekoodi löytyy seuraavista koodiarkistoista:"
+		},
 		"title2": "Avoimen lähdekoodin komponentit",
 		"section2": {
+			"content": "Lexican avoimen lähdekoodin komponentit:",
 			"subtitle3": "Kirjasintyypit"
 		}
 	},
