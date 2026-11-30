@@ -125,7 +125,7 @@
 	"session": {
 		"loading": "Kaarte gi gelueden...",
 		"error": {
-			"title": "Et ass eppes schif gaangen",
+			"title": "Et ass eppes schifgaangen",
 			"description": "Probéiert dës Säit nei ze lueden.",
 			"button": "Nei lueden"
 		},
