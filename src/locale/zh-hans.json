@@ -78,7 +78,7 @@
 		},
 		"hyphenation": {
 			"title": "连字符连接",
-			"description": "将Lexeme划分为音节"
+			"description": "标记词位可以用连字符连接的位置"
 		},
 		"cancel": "取消",
 		"apply": "应用"

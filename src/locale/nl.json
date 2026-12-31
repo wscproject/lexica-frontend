@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"McDutchie",
 			"Siebrand",
 			"Sjoerddebruin"
 		]
@@ -77,7 +78,7 @@
 		},
 		"hyphenation": {
 			"title": "Afbreking",
-			"description": "Lexeem in zijn lettergrepen opdelen"
+			"description": "Markeer de posities waar een lexeem met koppeltekens kan worden opgedeeld"
 		},
 		"cancel": "Annuleren",
 		"apply": "Toepassen"
